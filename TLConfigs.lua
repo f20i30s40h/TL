@@ -11,6 +11,7 @@ function TLConfigs:SetupWindUI(entrance, name, author, folder, img, theme, openn
     Title = name,
     Author = author,
     Folder = folder,
+    IconThemed = true,
     Icon = "solar:sun-2-bold",
     Theme = theme or "Violet",
     NewElements = true,
